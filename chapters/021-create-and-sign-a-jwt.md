@@ -1,4 +1,4 @@
-﻿# Chapter 021: Create and Sign a JWT
+# Chapter 021: Create and Sign a JWT
 
 ## Goals
 
@@ -15,12 +15,12 @@ Install the package in a practice Node.js project with your chosen package manag
 Save this as an ES module file in a test project after installing jose:
 
 ~~~js
-import { generateKeyPair } from 'node:crypto';
+import { generateKeyPairSync } from 'node:crypto';
 import { SignJWT } from 'jose';
 
 // Demonstration only: a new key is generated every time this program runs.
 // Real services load managed signing keys from protected configuration.
-const { privateKey } = await generateKeyPair('ec', {
+const { privateKey } = generateKeyPairSync('ec', {
   namedCurve: 'prime256v1',
 });
 
