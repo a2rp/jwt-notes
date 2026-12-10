@@ -1,4 +1,4 @@
-﻿# Chapter 025: Authentication Middleware and Request Context
+# Chapter 025: Authentication Middleware and Request Context
 
 ## Goals
 
@@ -37,7 +37,7 @@ export async function authenticateBearer(authorization, publicKey) {
     throw new Error('unauthenticated');
   }
 
-  const match = /^Bearer ([^\\s,]+)$/i.exec(authorization);
+  const match = /^Bearer ([^\s,]+)$/i.exec(authorization);
   if (!match) {
     throw new Error('unauthenticated');
   }
